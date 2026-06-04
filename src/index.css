@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --bg:        hsl(157, 29%, 8%);
+  --bg2:       hsl(157, 29%, 10%);
+  --bg3:       hsl(157, 29%, 12%);
+  --bg4:       hsl(157, 29%, 16%);
+  --bg-hover:  hsl(157, 29%, 18%);
+  --primary:   hsl(157, 29%, 40%);
+  --primary-d: hsl(157, 29%, 32%);
+  --primary-bg:hsl(157, 29%, 18%);
+  --secondary: hsl(32, 26%, 58%);
+  --secondary-bg: hsl(32, 26%, 18%);
+  --accent:    hsl(208, 30%, 35%);
+  --accent-bg: hsl(208, 30%, 18%);
+  --text:      hsl(0, 0%, 96%);
+  --text2:     hsl(0, 0%, 70%);
+  --text3:     hsl(0, 0%, 45%);
+  --border:    hsl(0 0% 70% / 0.12);
+  --border2:   hsl(0 0% 70% / 0.20);
+  --red:       hsl(0, 70%, 55%);
+  --red-bg:    hsl(0, 70%, 15%);
+  --green:     hsl(145, 55%, 45%);
+  --green-bg:  hsl(145, 55%, 12%);
+  --yellow:    hsl(40, 85%, 55%);
+  --orange:    hsl(25, 85%, 55%);
+  --radius:    0.75rem;
+  --radius-sm: 0.5rem;
+  --shadow:    0 4px 24px hsl(157 29% 4% / 0.6);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Outfit', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+#root { display: flex; min-height: 100vh; width: 100%; }
+
+input, select, textarea {
+  font-family: 'Outfit', system-ui, sans-serif;
+  background: var(--bg2) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border2) !important;
+  border-radius: var(--radius-sm) !important;
+  transition: border-color 0.15s;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--primary) !important;
+  outline: none !important;
+  box-shadow: 0 0 0 3px hsl(157 29% 40% / 0.15) !important;
+}
+input::placeholder, textarea::placeholder { color: var(--text3) !important; }
+option { background: var(--bg3); color: var(--text); }
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: var(--bg2); }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text3); }
+
+table { border-collapse: collapse; width: 100%; }
